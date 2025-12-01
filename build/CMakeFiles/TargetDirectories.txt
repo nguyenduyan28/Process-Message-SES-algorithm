@@ -1,3 +1,0 @@
-/Users/duyan/hcmus/Distributedsystem/SES_chat/build/CMakeFiles/ses_sim.dir
-/Users/duyan/hcmus/Distributedsystem/SES_chat/build/CMakeFiles/edit_cache.dir
-/Users/duyan/hcmus/Distributedsystem/SES_chat/build/CMakeFiles/rebuild_cache.dir
